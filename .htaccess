@@ -1,0 +1,125 @@
+RewriteEngine On
+
+# Local dev: use /tmp for sessions (cPanel path does not exist on Mac)
+<IfModule mod_php7.c>
+    php_value session.save_path "/tmp"
+</IfModule>
+
+# Redirect /home to index.php
+RewriteRule ^home/?$ index.php [L]
+
+# Redirect /about to about.php
+RewriteRule ^about/?$ about.php [L]
+
+# Redirect /cabin-crew-details to cabincrew.php
+RewriteRule ^cabin-crew-details/?$ cabincrew.php [L]
+
+# Redirect /courses to courses.php
+RewriteRule ^courses/?$ services.php [L]
+
+# Redirect /gallery to gallery.php
+RewriteRule ^gallery/?$ awards.php [L]
+
+# Redirect /computer to computer.php
+RewriteRule ^computer-number/?$ computer.php [L]
+
+#redirect /groundclass to groundclass.php
+RewriteRule ^ground-class-details/?$ groundclass.php [L]
+
+# Redirect /ground-staff-details to groundstaff.php
+RewriteRule ^ground-staff-details/?$ groundstaff.php [L]
+
+# Redirect /register to register.php
+RewriteRule ^register/?$ register.php [L]
+
+# Redirect /contact to contact.php
+RewriteRule ^contact/?$ contact.php [L]
+
+# Redirect /event-registration to event-registration.php
+RewriteRule ^event-registration/?$ event-registration.php [L]
+
+# BEGIN cPanel-generated php ini directives, do not edit
+# Manual editing of this file may result in unexpected behavior.
+# To make changes to this file, use the cPanel MultiPHP INI Editor (Home >> Software >> MultiPHP INI Editor)
+# For more information, read our documentation (https://go.cpanel.net/EA4ModifyINI)
+<IfModule php8_module>
+    php_flag display_errors On
+    php_value max_execution_time 30
+    php_value max_input_time 60
+    php_value max_input_vars 1000
+    php_value memory_limit 32M
+    php_value post_max_size 32M
+    php_value session.gc_maxlifetime 1440
+    php_value session.save_path "/tmp"
+    php_value upload_max_filesize 100M
+    php_flag zlib.output_compression Off
+</IfModule>
+<IfModule lsapi_module>
+    php_flag display_errors On
+    php_value max_execution_time 30
+    php_value max_input_time 60
+    php_value max_input_vars 1000
+    php_value memory_limit 32M
+    php_value post_max_size 32M
+    php_value session.gc_maxlifetime 1440
+    php_value session.save_path "/tmp"
+    php_value upload_max_filesize 100M
+    php_flag zlib.output_compression Off
+</IfModule>
+# END cPanel-generated php ini directives, do not edit
+
+# BEGIN cPanel-generated php ini directives, do not edit
+# Manual editing of this file may result in unexpected behavior.
+# To make changes to this file, use the cPanel MultiPHP INI Editor (Home >> Software >> MultiPHP INI Editor)
+# For more information, read our documentation (https://go.cpanel.net/EA4ModifyINI)
+<IfModule php8_module>
+    php_flag display_errors On
+    php_value max_execution_time 120
+    php_value max_input_time 120
+    php_value max_input_vars 2000
+    php_value memory_limit 64M
+    php_value post_max_size 60M
+    php_value session.gc_maxlifetime 1440
+    php_value session.save_path "/tmp"
+    php_value upload_max_filesize 60M
+    php_flag zlib.output_compression Off
+</IfModule>
+<IfModule lsapi_module>
+    php_flag display_errors On
+    php_value max_execution_time 120
+    php_value max_input_time 120
+    php_value max_input_vars 2000
+    php_value memory_limit 64M
+    php_value post_max_size 60M
+    php_value session.gc_maxlifetime 1440
+    php_value session.save_path "/tmp"
+    php_value upload_max_filesize 60M
+    php_flag zlib.output_compression Off
+</IfModule>
+
+
+
+# 🗃️ Cache-Control
+# <IfModule mod_headers.c>
+    # <FilesMatch "\.(jpg|jpeg|png|gif|webp|svg|css|js|woff2?|ttf)$">
+        # Header set Cache-Control "max-age=31536000, public"
+        # </FilesMatch>
+    # </IfModule>
+
+# 🗜️ Gzip compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE text/javascript
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/json
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE image/svg+xml
+    AddOutputFilterByType DEFLATE font/woff2
+    AddOutputFilterByType DEFLATE font/woff
+</IfModule>
+
+# ❌ Custom 404
+ErrorDocument 404 /404.php
+
+# END cPanel-generated php ini directives, do not edit

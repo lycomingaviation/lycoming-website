@@ -1,0 +1,56 @@
+[16-Mar-2025 15:33:31 UTC] PHP Warning:  include_once(libs/class.database.php): failed to open stream: No such file or directory in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/ajax.php on line 2
+[16-Mar-2025 15:33:31 UTC] PHP Warning:  include_once(): Failed opening 'libs/class.database.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/ajax.php on line 2
+[16-Mar-2025 15:33:31 UTC] PHP Warning:  include_once(libs/class.session.php): failed to open stream: No such file or directory in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/ajax.php on line 3
+[16-Mar-2025 15:33:31 UTC] PHP Warning:  include_once(): Failed opening 'libs/class.session.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/ajax.php on line 3
+[16-Mar-2025 15:33:31 UTC] PHP Warning:  include_once(libs/functions.php): failed to open stream: No such file or directory in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/ajax.php on line 4
+[16-Mar-2025 15:33:31 UTC] PHP Warning:  include_once(): Failed opening 'libs/functions.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/ajax.php on line 4
+[16-Mar-2025 15:50:54 UTC] PHP Warning:  include_once(assets/libs/class.database.php): failed to open stream: No such file or directory in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/mail_reply.php on line 13
+[16-Mar-2025 15:50:54 UTC] PHP Warning:  include_once(): Failed opening 'assets/libs/class.database.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/mail_reply.php on line 13
+[16-Mar-2025 15:50:54 UTC] PHP Warning:  include_once(assets/libs/class.session.php): failed to open stream: No such file or directory in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/mail_reply.php on line 14
+[16-Mar-2025 15:50:54 UTC] PHP Warning:  include_once(): Failed opening 'assets/libs/class.session.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/mail_reply.php on line 14
+[16-Mar-2025 15:50:54 UTC] PHP Warning:  include_once(assets/libs/functions.php): failed to open stream: No such file or directory in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/mail_reply.php on line 15
+[16-Mar-2025 15:50:54 UTC] PHP Warning:  include_once(): Failed opening 'assets/libs/functions.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/mail_reply.php on line 15
+[16-Mar-2025 15:50:54 UTC] PHP Warning:  include_once(assets/libs/tables.config.php): failed to open stream: No such file or directory in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/mail_reply.php on line 16
+[16-Mar-2025 15:50:54 UTC] PHP Warning:  include_once(): Failed opening 'assets/libs/tables.config.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/mail_reply.php on line 16
+[16-Mar-2025 15:50:54 UTC] PHP Fatal error:  Uncaught Error: Class 'Session' not found in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/mail_reply.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/mail_reply.php on line 18
+[16-Mar-2025 15:57:12 UTC] PHP Warning:  include_once(../class.database.php): failed to open stream: No such file or directory in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/get_con.php on line 5
+[16-Mar-2025 15:57:12 UTC] PHP Warning:  include_once(): Failed opening '../class.database.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/get_con.php on line 5
+[16-Mar-2025 15:57:12 UTC] PHP Warning:  include_once(../functions.php): failed to open stream: No such file or directory in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/get_con.php on line 6
+[16-Mar-2025 15:57:12 UTC] PHP Warning:  include_once(): Failed opening '../functions.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/get_con.php on line 6
+[16-Mar-2025 15:57:12 UTC] PHP Notice:  Undefined index: id in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/get_con.php on line 9
+[16-Mar-2025 15:57:12 UTC] PHP Warning:  Use of undefined constant TBL_STATE - assumed 'TBL_STATE' (this will throw an Error in a future version of PHP) in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/get_con.php on line 11
+[16-Mar-2025 15:57:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/get_con.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/get_con.php on line 13
+[16-Aug-2025 02:08:59 UTC] PHP Warning:  include_once(libs/class.database.php): failed to open stream: No such file or directory in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/ajax.php on line 2
+[16-Aug-2025 02:08:59 UTC] PHP Warning:  include_once(): Failed opening 'libs/class.database.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/ajax.php on line 2
+[16-Aug-2025 02:08:59 UTC] PHP Warning:  include_once(libs/class.session.php): failed to open stream: No such file or directory in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/ajax.php on line 3
+[16-Aug-2025 02:08:59 UTC] PHP Warning:  include_once(): Failed opening 'libs/class.session.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/ajax.php on line 3
+[16-Aug-2025 02:08:59 UTC] PHP Warning:  include_once(libs/functions.php): failed to open stream: No such file or directory in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/ajax.php on line 4
+[16-Aug-2025 02:08:59 UTC] PHP Warning:  include_once(): Failed opening 'libs/functions.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/ajax.php on line 4
+[16-Aug-2025 02:09:03 UTC] PHP Warning:  include_once(../class.database.php): failed to open stream: No such file or directory in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/get_con.php on line 5
+[16-Aug-2025 02:09:03 UTC] PHP Warning:  include_once(): Failed opening '../class.database.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/get_con.php on line 5
+[16-Aug-2025 02:09:03 UTC] PHP Warning:  include_once(../functions.php): failed to open stream: No such file or directory in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/get_con.php on line 6
+[16-Aug-2025 02:09:03 UTC] PHP Warning:  include_once(): Failed opening '../functions.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/get_con.php on line 6
+[16-Aug-2025 02:09:03 UTC] PHP Notice:  Undefined index: id in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/get_con.php on line 9
+[16-Aug-2025 02:09:03 UTC] PHP Warning:  Use of undefined constant TBL_STATE - assumed 'TBL_STATE' (this will throw an Error in a future version of PHP) in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/get_con.php on line 11
+[16-Aug-2025 02:09:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/get_con.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/get_con.php on line 13
+[16-Aug-2025 02:09:56 UTC] PHP Warning:  include_once(assets/libs/class.database.php): failed to open stream: No such file or directory in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/mail_reply.php on line 13
+[16-Aug-2025 02:09:56 UTC] PHP Warning:  include_once(): Failed opening 'assets/libs/class.database.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/mail_reply.php on line 13
+[16-Aug-2025 02:09:56 UTC] PHP Warning:  include_once(assets/libs/class.session.php): failed to open stream: No such file or directory in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/mail_reply.php on line 14
+[16-Aug-2025 02:09:56 UTC] PHP Warning:  include_once(): Failed opening 'assets/libs/class.session.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/mail_reply.php on line 14
+[16-Aug-2025 02:09:56 UTC] PHP Warning:  include_once(assets/libs/functions.php): failed to open stream: No such file or directory in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/mail_reply.php on line 15
+[16-Aug-2025 02:09:56 UTC] PHP Warning:  include_once(): Failed opening 'assets/libs/functions.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/mail_reply.php on line 15
+[16-Aug-2025 02:09:56 UTC] PHP Warning:  include_once(assets/libs/tables.config.php): failed to open stream: No such file or directory in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/mail_reply.php on line 16
+[16-Aug-2025 02:09:56 UTC] PHP Warning:  include_once(): Failed opening 'assets/libs/tables.config.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/mail_reply.php on line 16
+[16-Aug-2025 02:09:56 UTC] PHP Fatal error:  Uncaught Error: Class 'Session' not found in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/mail_reply.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/mail_reply.php on line 18

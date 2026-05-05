@@ -1,0 +1,9 @@
+[20-Nov-2025 07:53:39 UTC] Missing required field: name
+[28-Jan-2026 05:15:32 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/sdwftlmzs/public_html/registerAction.php on line 21
+[28-Jan-2026 05:15:32 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/sdwftlmzs/public_html/api/assets/libs/class.session.php on line 18
+[11-Feb-2026 06:45:33 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/sdwftlmzs/public_html/registerAction.php on line 21
+[11-Feb-2026 06:45:33 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/sdwftlmzs/public_html/api/assets/libs/class.session.php on line 18
+[13-Feb-2026 08:31:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/sdwftlmzs/public_html/registerAction.php on line 21
+[13-Feb-2026 08:31:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/sdwftlmzs/public_html/api/assets/libs/class.session.php on line 18
+[13-Feb-2026 08:35:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/sdwftlmzs/public_html/registerAction.php on line 21
+[13-Feb-2026 08:35:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/sdwftlmzs/public_html/api/assets/libs/class.session.php on line 18

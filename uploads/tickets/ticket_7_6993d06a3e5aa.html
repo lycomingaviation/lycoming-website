@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; }
+body { font-family: DejaVu Sans, Arial, sans-serif; background: #fff; }
+.ticket { width: 570pt; border-collapse: collapse; border: 1px solid #e0e0e0; table-layout: fixed; }
+.ticket td { vertical-align: top; }
+.sidebar { width: 24pt; background: #FF6B35; color: #fff; font-size: 8pt; font-weight: bold; text-align: center; padding: 8pt 2pt; }
+.main { padding: 12pt 16pt; background: #fafafa; }
+.org { font-size: 10pt; color: #555; margin-bottom: 10pt; }
+.row { margin-bottom: 4pt; font-size: 11pt; }
+.row strong { display: inline-block; width: 42pt; color: #666; }
+.details { background: #FF6B35; color: #fff; padding: 8pt 12pt; margin: 10pt 0; font-size: 10pt; }
+.details span { display: inline-block; margin-right: 16pt; }
+.details strong { font-size: 8pt; opacity: 0.9; display: block; }
+.barcode { height: 28pt; background: #333; margin: 8pt 0; }
+.route { margin-top: 8pt; font-size: 10pt; }
+.route span { display: inline-block; padding: 2pt 6pt; background: #eee; margin-right: 6pt; }
+.stub { width: 140pt; padding: 10pt; border-left: 2px dashed #ccc; font-size: 9pt; background: #fff; }
+.stub .header { background: #FF6B35; color: #fff; padding: 6pt; text-align: center; font-weight: bold; font-size: 8pt; margin-bottom: 8pt; }
+.stub .row { margin-bottom: 4pt; font-size: 9pt; }
+</style>
+</head>
+<body>
+<table class="ticket" cellpadding="0" cellspacing="0">
+<tr>
+  <td class="sidebar" width="24"><div>B<br>O<br>A<br>R<br>D<br>I<br>N<br>G<br><br>P<br>A<br>S<br>S</div></td>
+  <td class="main" width="406">
+    <div class="org">LYCOMING AVIATION ACADEMY</div>
+    <div class="row"><strong>Name:</strong> ELAMATHI</div>
+    <div class="row"><strong>Date:</strong> 15/03/2026</div>
+    <div class="row"><strong>Time:</strong> 9:00 AM</div>
+    <div class="details">
+      <span><strong>Flight</strong>000007</span>
+      <span><strong>Gate</strong>7</span>
+      <span><strong>Seat</strong>EL63</span>
+    </div>
+    <div class="barcode" style="width: 140pt;"></div>
+    <div class="route">
+      <span>From: INA</span>
+      <span style="color:#FF6B35">&#9654;</span>
+      <span>To: USA</span>
+    </div>
+  </td>
+  <td class="stub" width="140">
+    <div class="header">BOARDING PASS</div>
+    <div class="row"><strong>Date:</strong> 15/03/2026</div>
+    <div class="row"><strong>Time:</strong> 9:00 AM</div>
+    <div class="row"><strong>Flight:</strong> 000007</div>
+    <div class="row"><strong>Seat:</strong> EL63</div>
+    <div class="row"><strong>From:</strong> INA</div>
+    <div class="row"><strong>To:</strong> USA</div>
+    <div class="barcode" style="width: 80pt; height: 20pt; margin-top: 6pt;"></div>
+  </td>
+</tr>
+</table>
+</body>
+</html>

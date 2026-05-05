@@ -1,0 +1,16 @@
+[17-Mar-2025 06:38:25 UTC] PHP Fatal error:  Uncaught Error: Interface 'Firebase\JWT\JWTExceptionWithPayloadInterface' not found in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/vendor/firebase/php-jwt/src/ExpiredException.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/vendor/firebase/php-jwt/src/ExpiredException.php on line 5
+[17-Mar-2025 09:45:09 UTC] PHP Fatal error:  Uncaught Error: Interface 'Firebase\JWT\JWTExceptionWithPayloadInterface' not found in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/vendor/firebase/php-jwt/src/BeforeValidException.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/vwyprcfo/public_html/kgischool.edu.in/api/assets/libs/vendor/firebase/php-jwt/src/BeforeValidException.php on line 5
+[16-Aug-2025 02:10:44 UTC] PHP Fatal error:  Uncaught Error: Interface 'Firebase\JWT\JWTExceptionWithPayloadInterface' not found in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/vendor/firebase/php-jwt/src/BeforeValidException.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/vendor/firebase/php-jwt/src/BeforeValidException.php on line 5
+[16-Aug-2025 02:10:50 UTC] PHP Fatal error:  Uncaught Error: Interface 'Firebase\JWT\JWTExceptionWithPayloadInterface' not found in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/vendor/firebase/php-jwt/src/ExpiredException.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/xptuewse/public_html/dev/aset.sriselvamandco.com/api/assets/libs/vendor/firebase/php-jwt/src/ExpiredException.php on line 5
