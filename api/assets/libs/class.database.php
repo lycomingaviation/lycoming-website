@@ -29,7 +29,7 @@ class MySQLDatabase
 	public function open_connection()
 	{
 		//	exit("openC");	
-		$this->connection = mysqli_connect(DB_SERVER, DB_USER, DB_PASS, DB_NAME);
+		$this->connection = mysqli_connect(DB_SERVER, DB_USER, DB_PASS, DB_NAME, defined('DB_PORT') ? DB_PORT : 3306);
 
 		if (function_exists('mysqli_set_charset'))
 			mysqli_set_charset($this->connection, 'utf8');

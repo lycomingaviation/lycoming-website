@@ -1,12 +1,13 @@
 <?php
-	define( 'DB_SERVER', 'localhost' );
-	define( 'DB_USER', 'root' );
-	define( 'DB_PASS', '' );
-	define( 'DB_NAME', 'lycoming' );
-	define( 'DB_PREFIX', 'tbl_' ); 
-	define( 'JWT_SECRET_KEY', 'KgWebitebulitEducation&ComplexKey#With@256Bits1234567890' );
-	define( 'IMAGE_BASE_PATH', 'http://localhost/pro/lycoming/lycoming-website/api/uploads/' );
-	define( 'BASE_URL', 'http://localhost/pro/lycoming/lycoming-website/' );
+	define( 'DB_SERVER', getenv('DB_SERVER') ?: 'localhost' );
+	define( 'DB_USER',   getenv('DB_USER')   ?: 'root' );
+	define( 'DB_PASS',   getenv('DB_PASS')   ?: '' );
+	define( 'DB_NAME',   getenv('DB_NAME')   ?: 'lycoming' );
+	define( 'DB_PORT',   (int)(getenv('DB_PORT') ?: 3306) );
+	define( 'DB_PREFIX', 'tbl_' );
+	define( 'JWT_SECRET_KEY', getenv('JWT_SECRET_KEY') ?: 'KgWebitebulitEducation&ComplexKey#With@256Bits1234567890' );
+	define( 'IMAGE_BASE_PATH', getenv('IMAGE_BASE_PATH') ?: 'http://localhost/pro/lycoming/lycoming-website/api/uploads/' );
+	define( 'BASE_URL',        getenv('BASE_URL')        ?: 'http://localhost/pro/lycoming/lycoming-website/' );
 
 	// Razorpay (add your Key ID and Key Secret from https://dashboard.razorpay.com/app/keys)
 	define( 'RAZORPAY_KEY_ID', 'rzp_test_SI3QjWpvnTZJ12' );
