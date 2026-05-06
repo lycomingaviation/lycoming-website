@@ -7,7 +7,7 @@ include_once 'class.session.php';
 include_once 'class.database.php';
 if($_SERVER["REQUEST_METHOD"]=="GET")
 {
-$mode=$_REQUEST["mode"];
+$mode = $_REQUEST["mode"] ?? '';
 }
  function redirect_to($url)
 {

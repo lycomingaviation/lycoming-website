@@ -1,0 +1,59 @@
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# Logs
+*.log
+error_log
+php_error.log
+api/error_log
+
+# PHP / Composer
+vendor/
+composer.lock
+composer.phar
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+api/assets/libs/db.config.local.php
+
+# User uploads (do not version-track runtime media)
+api/uploads/*
+!api/uploads/.gitkeep
+
+# Build / cache
+*.cache
+.phpunit.result.cache
+.tmp/
+tmp/
+cache/
+
+# Backups / archives
+*.bak
+*.orig
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# SQL dumps (large; keep schema only if needed)
+*.sql.gz
+*.sql.bz2
+
+# Generated
+sitemap.xml.gz
+
+# Railway local
+.railway/
